@@ -1,4 +1,3 @@
-# How to work with repository
 ## Before start
 1. Clone this repository to your PC.
 ```
